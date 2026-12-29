@@ -1,0 +1,8 @@
+mixed       8 | 12000 events, 2349 fills, parity verified
+mixed     128 | 12000 events, 2385 fills, parity verified
+mixed    1024 | 12000 events, 2421 fills, parity verified
+flow        0 | 12000 events, 7063 fills, parity verified
+passive  1024 | 12000 events, 0 fills, parity verified
+churn    1024 | 12000 events, 0 fills, parity verified
+sweep    1024 | 11275 events, 11264 fills, parity verified
+Results written to results

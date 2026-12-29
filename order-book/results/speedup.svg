@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 962 568" width="962" height="568" role="img">
+<title>Throughput relative to the original sorting implementation</title>
+<rect width="100%" height="100%" fill="#f7fafc"/>
+<g font-family="Arial, sans-serif" fill="#163047">
+<text x="26" y="40" text-anchor="start" font-size="27" font-weight="700" fill="#163047">Throughput relative to per-order sorting</text>
+<text x="26" y="70" text-anchor="start" font-size="17" font-weight="400" fill="#455c70">Median batch times   /   1.00× = original   /   Higher is faster</text>
+<text x="26" y="112" text-anchor="start" font-size="17" font-weight="700" fill="#163047">Workload</text>
+<text x="268" y="112" text-anchor="end" font-size="17" font-weight="700" fill="#163047">Levels</text>
+<text x="366" y="112" text-anchor="middle" font-size="17" font-weight="700" fill="#163047">Heap</text>
+<text x="526" y="112" text-anchor="middle" font-size="17" font-weight="700" fill="#163047">Indexed heap</text>
+<text x="686" y="112" text-anchor="middle" font-size="17" font-weight="700" fill="#163047">Bisect list</text>
+<text x="846" y="112" text-anchor="middle" font-size="17" font-weight="700" fill="#163047">SortedDict</text>
+<text x="26" y="157" text-anchor="start" font-size="18" font-weight="400" fill="#163047">Mixed</text>
+<text x="268" y="157" text-anchor="end" font-size="17" font-weight="400" fill="#163047">8</text>
+<rect x="290" y="126" width="152" height="47" rx="5" fill="rgb(233, 239, 243)"/>
+<text x="366" y="157" text-anchor="middle" font-size="19" font-weight="700" fill="#102536">1.05×</text>
+<rect x="450" y="126" width="152" height="47" rx="5" fill="rgb(223, 209, 208)"/>
+<text x="526" y="157" text-anchor="middle" font-size="19" font-weight="700" fill="#102536">0.83×</text>
+<rect x="610" y="126" width="152" height="47" rx="5" fill="rgb(234, 240, 244)"/>
+<text x="686" y="157" text-anchor="middle" font-size="19" font-weight="700" fill="#102536">1.01×</text>
+<rect x="770" y="126" width="152" height="47" rx="5" fill="rgb(208, 170, 161)"/>
+<text x="846" y="157" text-anchor="middle" font-size="19" font-weight="700" fill="#102536">0.65×</text>
+<text x="26" y="211" text-anchor="start" font-size="18" font-weight="400" fill="#163047">Mixed</text>
+<text x="268" y="211" text-anchor="end" font-size="17" font-weight="400" fill="#163047">128</text>
+<rect x="290" y="180" width="152" height="47" rx="5" fill="rgb(159, 193, 194)"/>
+<text x="366" y="211" text-anchor="middle" font-size="19" font-weight="700" fill="#102536">4.68×</text>
+<rect x="450" y="180" width="152" height="47" rx="5" fill="rgb(188, 211, 213)"/>
+<text x="526" y="211" text-anchor="middle" font-size="19" font-weight="700" fill="#102536">2.61×</text>
+<rect x="610" y="180" width="152" height="47" rx="5" fill="rgb(160, 193, 195)"/>
+<text x="686" y="211" text-anchor="middle" font-size="19" font-weight="700" fill="#102536">4.60×</text>
+<rect x="770" y="180" width="152" height="47" rx="5" fill="rgb(183, 208, 210)"/>
+<text x="846" y="211" text-anchor="middle" font-size="19" font-weight="700" fill="#102536">2.85×</text>
+<text x="26" y="265" text-anchor="start" font-size="18" font-weight="400" fill="#163047">Mixed</text>
+<text x="268" y="265" text-anchor="end" font-size="17" font-weight="400" fill="#163047">1,024</text>
+<rect x="290" y="234" width="152" height="47" rx="5" fill="rgb(29, 112, 109)"/>
+<text x="366" y="265" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">65.09×</text>
+<rect x="450" y="234" width="152" height="47" rx="5" fill="rgb(68, 136, 134)"/>
+<text x="526" y="265" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">29.70×</text>
+<rect x="610" y="234" width="152" height="47" rx="5" fill="rgb(34, 115, 112)"/>
+<text x="686" y="265" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">58.61×</text>
+<rect x="770" y="234" width="152" height="47" rx="5" fill="rgb(53, 127, 125)"/>
+<text x="846" y="265" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">40.13×</text>
+<text x="26" y="319" text-anchor="start" font-size="18" font-weight="400" fill="#163047">Random flow</text>
+<text x="268" y="319" text-anchor="end" font-size="17" font-weight="400" fill="#163047">Variable</text>
+<rect x="290" y="288" width="152" height="47" rx="5" fill="rgb(214, 227, 230)"/>
+<text x="366" y="319" text-anchor="middle" font-size="19" font-weight="700" fill="#102536">1.54×</text>
+<rect x="450" y="288" width="152" height="47" rx="5" fill="rgb(230, 237, 240)"/>
+<text x="526" y="319" text-anchor="middle" font-size="19" font-weight="700" fill="#102536">1.12×</text>
+<rect x="610" y="288" width="152" height="47" rx="5" fill="rgb(212, 226, 229)"/>
+<text x="686" y="319" text-anchor="middle" font-size="19" font-weight="700" fill="#102536">1.59×</text>
+<rect x="770" y="288" width="152" height="47" rx="5" fill="rgb(233, 239, 243)"/>
+<text x="846" y="319" text-anchor="middle" font-size="19" font-weight="700" fill="#102536">1.03×</text>
+<text x="26" y="373" text-anchor="start" font-size="18" font-weight="400" fill="#163047">Passive</text>
+<text x="268" y="373" text-anchor="end" font-size="17" font-weight="400" fill="#163047">1,024</text>
+<rect x="290" y="342" width="152" height="47" rx="5" fill="rgb(8, 99, 95)"/>
+<text x="366" y="373" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">108.69×</text>
+<rect x="450" y="342" width="152" height="47" rx="5" fill="rgb(13, 102, 99)"/>
+<text x="526" y="373" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">89.69×</text>
+<rect x="610" y="342" width="152" height="47" rx="5" fill="rgb(17, 105, 101)"/>
+<text x="686" y="373" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">82.65×</text>
+<rect x="770" y="342" width="152" height="47" rx="5" fill="rgb(30, 113, 110)"/>
+<text x="846" y="373" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">63.42×</text>
+<text x="26" y="427" text-anchor="start" font-size="18" font-weight="400" fill="#163047">Churn</text>
+<text x="268" y="427" text-anchor="end" font-size="17" font-weight="400" fill="#163047">1,024</text>
+<rect x="290" y="396" width="152" height="47" rx="5" fill="rgb(27, 111, 107)"/>
+<text x="366" y="427" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">68.05×</text>
+<rect x="450" y="396" width="152" height="47" rx="5" fill="rgb(59, 131, 128)"/>
+<text x="526" y="427" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">35.61×</text>
+<rect x="610" y="396" width="152" height="47" rx="5" fill="rgb(48, 124, 121)"/>
+<text x="686" y="427" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">44.63×</text>
+<rect x="770" y="396" width="152" height="47" rx="5" fill="rgb(71, 138, 137)"/>
+<text x="846" y="427" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">27.65×</text>
+<text x="26" y="481" text-anchor="start" font-size="18" font-weight="400" fill="#163047">Sweep + refill</text>
+<text x="268" y="481" text-anchor="end" font-size="17" font-weight="400" fill="#163047">1,024</text>
+<rect x="290" y="450" width="152" height="47" rx="5" fill="rgb(212, 181, 175)"/>
+<text x="366" y="481" text-anchor="middle" font-size="19" font-weight="700" fill="#102536">0.70×</text>
+<rect x="450" y="450" width="152" height="47" rx="5" fill="rgb(164, 58, 29)"/>
+<text x="526" y="481" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">0.32×</text>
+<rect x="610" y="450" width="152" height="47" rx="5" fill="rgb(219, 200, 196)"/>
+<text x="686" y="481" text-anchor="middle" font-size="19" font-weight="700" fill="#102536">0.78×</text>
+<rect x="770" y="450" width="152" height="47" rx="5" fill="rgb(187, 116, 98)"/>
+<text x="846" y="481" text-anchor="middle" font-size="19" font-weight="700" fill="#102536">0.47×</text>
+<text x="26" y="545" text-anchor="start" font-size="16" font-weight="400" fill="#455c70">Levels per side at setup. Sweep starts with asks only. Synthetic events include cancels.</text>
+</g>
+</svg>

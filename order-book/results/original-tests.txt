@@ -1,0 +1,8 @@
+test_buy_sweeps_best_price_then_fifo_and_preserves_partial_order (test_order_book.MatchingTests.test_buy_sweeps_best_price_then_fifo_and_preserves_partial_order) ... ok
+test_cancelled_order_cannot_match_or_be_reused (test_order_book.MatchingTests.test_cancelled_order_cannot_match_or_be_reused) ... ok
+test_sell_sweeps_highest_bid_and_rests_remaining_quantity (test_order_book.MatchingTests.test_sell_sweeps_highest_bid_and_rests_remaining_quantity) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK

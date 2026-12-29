@@ -1,0 +1,22 @@
+test_bid_fifo_after_middle_cancel_and_partial_fill (test_correctness.ContractTests.test_bid_fifo_after_middle_cancel_and_partial_fill) ... ok
+test_cancel_unknown_partial_and_inactive (test_correctness.ContractTests.test_cancel_unknown_partial_and_inactive) ... ok
+test_duplicate_ids_at_all_lifecycle_stages (test_correctness.ContractTests.test_duplicate_ids_at_all_lifecycle_stages) ... ok
+test_invalid_inputs_are_atomic_and_do_not_reserve_id (test_correctness.ContractTests.test_invalid_inputs_are_atomic_and_do_not_reserve_id) ... ok
+test_large_integer_ticks_are_exact (test_correctness.ContractTests.test_large_integer_ticks_are_exact) ... ok
+test_no_cross_then_exact_touch (test_correctness.ContractTests.test_no_cross_then_exact_touch) ... ok
+test_price_improvement_limit_and_residual (test_correctness.ContractTests.test_price_improvement_limit_and_residual) ... ok
+test_bisect (test_correctness.DifferentialTests.test_bisect) ... ok
+test_heap (test_correctness.DifferentialTests.test_heap) ... ok
+test_indexed (test_correctness.DifferentialTests.test_indexed) ... ok
+test_sortedmap (test_correctness.DifferentialTests.test_sortedmap) ... ok
+test_buried_price_reopens_without_duplicate_or_revived_order (test_correctness.HeapTests.test_buried_price_reopens_without_duplicate_or_revived_order) ... ok
+test_mass_cancellation_bounds_index_on_both_sides (test_correctness.HeapTests.test_mass_cancellation_bounds_index_on_both_sides) ... ok
+test_one_fill_exposes_many_stale_prices (test_correctness.HeapTests.test_one_fill_exposes_many_stale_prices) ... ok
+test_buy_sweeps_best_price_then_fifo_and_preserves_partial_order (test_order_book.MatchingTests.test_buy_sweeps_best_price_then_fifo_and_preserves_partial_order) ... ok
+test_cancelled_order_cannot_match_or_be_reused (test_order_book.MatchingTests.test_cancelled_order_cannot_match_or_be_reused) ... ok
+test_sell_sweeps_highest_bid_and_rests_remaining_quantity (test_order_book.MatchingTests.test_sell_sweeps_highest_bid_and_rests_remaining_quantity) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.884s
+
+OK
